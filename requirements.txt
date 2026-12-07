@@ -1,0 +1,8 @@
+# Linux + NVIDIA GPU/CUDA required for full training.
+# Install the matching CUDA PyTorch build first; tested with 2.7.0+cu128.
+torch==2.7.0
+mujoco==3.17.0
+mujoco-warp==3.17.0
+warp-lang==1.15.0
+numpy
+matplotlib
